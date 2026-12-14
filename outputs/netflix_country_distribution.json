@@ -1,0 +1,3742 @@
+[
+  {
+    "country":", France, Algeria",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":", South Korea",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Argentina",
+    "Movie":38,
+    "TV Show":18
+  },
+  {
+    "country":"Argentina, Brazil, France, Poland, Germany, Denmark",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Argentina, Chile",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Argentina, Chile, Peru",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Argentina, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Argentina, France, United States, Germany, Qatar",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Argentina, Italy",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Argentina, Spain",
+    "Movie":7,
+    "TV Show":1
+  },
+  {
+    "country":"Argentina, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Argentina, United States, Mexico",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Argentina, Uruguay, Serbia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Argentina, Uruguay, Spain, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Argentina, Venezuela",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Australia",
+    "Movie":39,
+    "TV Show":48
+  },
+  {
+    "country":"Australia, Armenia, Japan, Jordan, Mexico, Mongolia, New Zealand, Philippines, South Africa, Sweden, United States, Uruguay",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Australia, Canada",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"Australia, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Australia, France, Ireland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Australia, Germany",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Australia, India",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Australia, Iraq",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Australia, New Zealand",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Australia, New Zealand, United States",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Australia, United Arab Emirates",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Australia, United Kingdom",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"Australia, United Kingdom, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Australia, United Kingdom, United Arab Emirates, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Australia, United Kingdom, United States, New Zealand, Italy, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Australia, United States",
+    "Movie":10,
+    "TV Show":3
+  },
+  {
+    "country":"Austria",
+    "Movie":5,
+    "TV Show":0
+  },
+  {
+    "country":"Austria, Czech Republic",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Austria, Germany",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Austria, Iraq, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Austria, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Bangladesh",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"Belarus",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Belgium",
+    "Movie":1,
+    "TV Show":8
+  },
+  {
+    "country":"Belgium, France",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"Belgium, France, Netherlands",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Belgium, Ireland, Netherlands, Germany, Afghanistan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Belgium, Netherlands",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"Belgium, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Belgium, United Kingdom, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Brazil",
+    "Movie":50,
+    "TV Show":27
+  },
+  {
+    "country":"Brazil, France",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Brazil, France, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Brazil, India, China, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Brazil, Netherlands, United States, Colombia, Austria, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Brazil, United Kingdom",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Brazil, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Bulgaria",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Bulgaria, United States",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"Bulgaria, United States, Spain, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Cambodia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Cambodia, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Cameroon",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada",
+    "Movie":122,
+    "TV Show":59
+  },
+  {
+    "country":"Canada, Australia",
+    "Movie":0,
+    "TV Show":2
+  },
+  {
+    "country":"Canada, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, Brazil",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Canada, France",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Canada, France, Italy, Morocco, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, France, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, Germany, France, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, Germany, South Africa",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Canada, Hungary, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, India",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, India, Thailand, United States, United Arab Emirates",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, Ireland, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, Japan, Netherlands",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Canada, Japan, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, Luxembourg",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, Mexico, Germany, South Africa",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, Nigeria",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, Nigeria, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, Norway",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, South Africa",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, South Korea, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, Spain",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, Spain, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, United Kingdom",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"Canada, United Kingdom, Netherlands",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, United Kingdom, United States",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"Canada, United States",
+    "Movie":32,
+    "TV Show":13
+  },
+  {
+    "country":"Canada, United States, Cayman Islands",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, United States, Denmark",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, United States, France",
+    "Movie":0,
+    "TV Show":2
+  },
+  {
+    "country":"Canada, United States, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, United States, India, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, United States, Ireland",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Canada, United States, Mexico",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, United States, United Kingdom",
+    "Movie":4,
+    "TV Show":0
+  },
+  {
+    "country":"Canada, United States, United Kingdom, France, Luxembourg",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Chile",
+    "Movie":11,
+    "TV Show":3
+  },
+  {
+    "country":"Chile, Argentina",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Chile, Argentina, France, Spain, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Chile, Brazil",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Chile, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Chile, Italy",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Chile, Peru",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Chile, Spain, Argentina, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Chile, United States, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"China",
+    "Movie":28,
+    "TV Show":38
+  },
+  {
+    "country":"China, Canada, United States",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"China, Germany, India, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"China, Hong Kong",
+    "Movie":13,
+    "TV Show":1
+  },
+  {
+    "country":"China, Hong Kong, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"China, India, Nepal",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"China, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"China, Morocco, Hong Kong",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"China, South Korea, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"China, Spain, South Korea, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"China, Taiwan",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"China, United Kingdom",
+    "Movie":1,
+    "TV Show":2
+  },
+  {
+    "country":"China, United States",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"China, United States, Australia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"China, United States, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"China, United States, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Colombia",
+    "Movie":13,
+    "TV Show":22
+  },
+  {
+    "country":"Colombia, Mexico",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Colombia, Mexico, United States",
+    "Movie":0,
+    "TV Show":2
+  },
+  {
+    "country":"Colombia, Peru, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Colombia, United States",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Croatia",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Croatia, Slovenia, Serbia, Montenegro",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Cyprus",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Czech Republic, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Czech Republic, Slovakia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Czech Republic, United Kingdom, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Czech Republic, United Kingdom, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Czech Republic, United States",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"Denmark",
+    "Movie":5,
+    "TV Show":8
+  },
+  {
+    "country":"Denmark, Brazil, France, Portugal, Sweden",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Denmark, China",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Denmark, France, Belgium, Italy, Netherlands, United States, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Denmark, France, Poland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Denmark, France, United States, Sweden",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Denmark, Germany, Belgium, United Kingdom, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Denmark, Germany, Belgium, United Kingdom, France, Sweden",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Denmark, Indonesia, Finland, Norway, United Kingdom, Israel, France, United States, Germany, Netherlands",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Denmark, Singapore, Canada, United States",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Denmark, Spain",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Denmark, Sweden, Israel, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Denmark, United Kingdom, South Africa, Sweden, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Denmark, United Kingdom, Sweden",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Denmark, United States",
+    "Movie":1,
+    "TV Show":2
+  },
+  {
+    "country":"Denmark, Zimbabwe",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Egypt",
+    "Movie":92,
+    "TV Show":14
+  },
+  {
+    "country":"Egypt, Algeria",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Egypt, Austria, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Egypt, Denmark, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Egypt, France",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Egypt, Saudi Arabia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Finland",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Finland, France",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Finland, Germany",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Finland, Germany, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Finland, Sweden, Norway, Latvia, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Finland, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France",
+    "Movie":75,
+    "TV Show":49
+  },
+  {
+    "country":"France, Algeria",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Australia, Germany",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"France, Belgium",
+    "Movie":24,
+    "TV Show":3
+  },
+  {
+    "country":"France, Belgium, China, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Belgium, Italy",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Belgium, Luxembourg, Cambodia,",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Belgium, Luxembourg, Romania, Canada, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Belgium, Spain",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Belgium, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Brazil, Spain, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Canada",
+    "Movie":2,
+    "TV Show":1
+  },
+  {
+    "country":"France, Canada, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Canada, China, Cambodia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Canada, Italy, United States, China",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Canada, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Canada, United States, Spain",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, China, Japan, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Egypt",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"France, Germany",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"France, Germany, Czech Republic, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Germany, Switzerland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Iran, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Israel, Germany, United States, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Japan, United States",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"France, Lebanon",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Lebanon, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Luxembourg, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Luxembourg, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Malta, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Morocco",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Netherlands, Singapore",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Netherlands, South Africa, Finland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, New Zealand",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Norway, Lebanon, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Qatar",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, Senegal, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, South Korea, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, South Korea, Japan, United States",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"France, Switzerland, Spain, United States, United Arab Emirates",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, United Kingdom",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"France, United Kingdom, India",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, United Kingdom, United States",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"France, United States",
+    "Movie":6,
+    "TV Show":4
+  },
+  {
+    "country":"France, United States, Canada",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"France, United States, Mexico",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"France, United States, United Kingdom, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Georgia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Georgia, Germany, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany",
+    "Movie":47,
+    "TV Show":20
+  },
+  {
+    "country":"Germany, Australia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, Australia, France, China",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Germany, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, Canada, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, China, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, Czech Republic",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"Germany, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, France, Luxembourg, United Kingdom, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, France, Russia",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Germany, France, United States, Canada, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, Italy",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, Jordan, Netherlands",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, Sri Lanka",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, United Kingdom",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, United Kingdom, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, United States",
+    "Movie":12,
+    "TV Show":1
+  },
+  {
+    "country":"Germany, United States, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, United States, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, United States, Hong Kong, Singapore",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, United States, Italy",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Germany, United States, Sweden",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Germany, United States, United Kingdom, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ghana",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"Ghana, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Greece, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Guatemala",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Hong Kong",
+    "Movie":50,
+    "TV Show":3
+  },
+  {
+    "country":"Hong Kong, Canada, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Hong Kong, China",
+    "Movie":16,
+    "TV Show":0
+  },
+  {
+    "country":"Hong Kong, China, Singapore",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Hong Kong, China, United States",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Hong Kong, Iceland, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Hong Kong, Taiwan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Hong Kong, United States",
+    "Movie":4,
+    "TV Show":0
+  },
+  {
+    "country":"Hungary",
+    "Movie":4,
+    "TV Show":0
+  },
+  {
+    "country":"Hungary, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Iceland",
+    "Movie":2,
+    "TV Show":3
+  },
+  {
+    "country":"Iceland, Sweden, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India",
+    "Movie":893,
+    "TV Show":79
+  },
+  {
+    "country":"India, Australia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, France",
+    "Movie":5,
+    "TV Show":0
+  },
+  {
+    "country":"India, Germany",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"India, Germany, Austria",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, Germany, France",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"India, Iran",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, Malaysia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, Mexico",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, Nepal",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, Pakistan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, Soviet Union",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"India, Switzerland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, Turkey",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, United Kingdom",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"India, United Kingdom, Canada, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, United Kingdom, China, Canada, Japan, South Korea, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, United Kingdom, France, Qatar",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"India, United States",
+    "Movie":9,
+    "TV Show":1
+  },
+  {
+    "country":"Indonesia",
+    "Movie":77,
+    "TV Show":2
+  },
+  {
+    "country":"Indonesia, Netherlands",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Indonesia, Singapore",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Indonesia, South Korea, Singapore",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Indonesia, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Indonesia, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Iran, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland",
+    "Movie":7,
+    "TV Show":3
+  },
+  {
+    "country":"Ireland, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland, Canada, Luxembourg, United States, United Kingdom, Philippines, India",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland, Canada, United Kingdom, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland, Canada, United States, United Kingdom",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Ireland, France, Iceland, United States, Mexico, Belgium, United Kingdom, Hong Kong",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland, Luxembourg, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland, South Africa",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland, Switzerland, United Kingdom, France, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland, United Kingdom",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland, United Kingdom, France, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland, United Kingdom, Greece, France, Netherlands",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland, United Kingdom, Italy, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland, United Kingdom, United States",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"Ireland, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland, United States, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Ireland, United States, United Kingdom",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Israel",
+    "Movie":5,
+    "TV Show":8
+  },
+  {
+    "country":"Israel, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Israel, Germany, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Israel, Germany, Poland, Luxembourg, Belgium, France, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Israel, Sweden, Germany, Netherlands",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Israel, United States",
+    "Movie":3,
+    "TV Show":2
+  },
+  {
+    "country":"Italy",
+    "Movie":32,
+    "TV Show":13
+  },
+  {
+    "country":"Italy, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Italy, Brazil, Greece",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Italy, Canada, France",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Italy, France",
+    "Movie":5,
+    "TV Show":0
+  },
+  {
+    "country":"Italy, France, Switzerland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Italy, Germany",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Italy, India",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Italy, South Africa, West Germany, Australia, United States",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Italy, Switzerland, Albania, Poland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Italy, Switzerland, France, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Italy, Turkey",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Italy, United Kingdom",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Italy, United Kingdom, France",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Italy, United States",
+    "Movie":3,
+    "TV Show":1
+  },
+  {
+    "country":"Italy, United States, Argentina",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Jamaica, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Japan",
+    "Movie":76,
+    "TV Show":169
+  },
+  {
+    "country":"Japan, Canada",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Japan, Canada, United States",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Japan, United States",
+    "Movie":9,
+    "TV Show":3
+  },
+  {
+    "country":"Jordan",
+    "Movie":0,
+    "TV Show":2
+  },
+  {
+    "country":"Kenya",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"Kenya, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Kuwait",
+    "Movie":4,
+    "TV Show":2
+  },
+  {
+    "country":"Kuwait, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Lebanon",
+    "Movie":9,
+    "TV Show":6
+  },
+  {
+    "country":"Lebanon, Canada, France",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Lebanon, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Lebanon, Palestine, Denmark, Qatar",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Lebanon, Qatar",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Lebanon, Syria",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Lebanon, United Arab Emirates",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Lebanon, United Arab Emirates, France, Switzerland, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Lebanon, United States, United Arab Emirates",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Luxembourg",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Malaysia",
+    "Movie":16,
+    "TV Show":6
+  },
+  {
+    "country":"Malaysia, Singapore, Hong Kong",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Mauritius",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Mauritius, South Africa",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Mexico",
+    "Movie":70,
+    "TV Show":40
+  },
+  {
+    "country":"Mexico, Argentina",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Mexico, Brazil",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Mexico, Finland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Mexico, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Mexico, France, Colombia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Mexico, Netherlands",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Mexico, Spain",
+    "Movie":3,
+    "TV Show":1
+  },
+  {
+    "country":"Mexico, United States",
+    "Movie":7,
+    "TV Show":6
+  },
+  {
+    "country":"Mexico, United States, Spain, Colombia",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Mozambique",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Namibia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Netherlands",
+    "Movie":15,
+    "TV Show":4
+  },
+  {
+    "country":"Netherlands, Belgium",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Netherlands, Belgium, Germany, Jordan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Netherlands, Belgium, United Kingdom, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Netherlands, Denmark, France, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Netherlands, Denmark, South Africa",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Netherlands, Germany, Denmark, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Netherlands, Germany, Italy, Canada",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Netherlands, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"New Zealand",
+    "Movie":10,
+    "TV Show":2
+  },
+  {
+    "country":"New Zealand, Australia, France, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"New Zealand, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"New Zealand, United Kingdom, Australia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"New Zealand, United States",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Nigeria",
+    "Movie":86,
+    "TV Show":9
+  },
+  {
+    "country":"Nigeria, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Norway",
+    "Movie":6,
+    "TV Show":5
+  },
+  {
+    "country":"Norway, Denmark",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Norway, Denmark, Netherlands, Sweden",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Norway, Denmark, Sweden",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Norway, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Norway, Germany, Sweden",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Norway, Iceland, United States",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Norway, Sweden",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Norway, United Kingdom, France, Ireland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Norway, United States",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Pakistan",
+    "Movie":14,
+    "TV Show":4
+  },
+  {
+    "country":"Pakistan, Norway, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Pakistan, United Arab Emirates",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Pakistan, United States",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Paraguay, Argentina",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Peru",
+    "Movie":4,
+    "TV Show":0
+  },
+  {
+    "country":"Peru, Germany, Norway",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Peru, United States, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Philippines",
+    "Movie":73,
+    "TV Show":2
+  },
+  {
+    "country":"Philippines, Canada, United Kingdom, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Philippines, Qatar",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Philippines, Singapore",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Philippines, Singapore, Indonesia",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Philippines, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Poland",
+    "Movie":18,
+    "TV Show":6
+  },
+  {
+    "country":"Poland,",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Poland, United States",
+    "Movie":2,
+    "TV Show":2
+  },
+  {
+    "country":"Poland, West Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Portugal, France, Poland, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Portugal, Spain",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Portugal, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Puerto Rico, United States, Colombia",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Romania",
+    "Movie":6,
+    "TV Show":0
+  },
+  {
+    "country":"Romania, Bulgaria, Hungary",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Romania, France, Switzerland, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Romania, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Romania, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Russia",
+    "Movie":1,
+    "TV Show":14
+  },
+  {
+    "country":"Russia, Poland, Serbia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Russia, Spain",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Russia, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Russia, United States, China",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Saudi Arabia",
+    "Movie":5,
+    "TV Show":3
+  },
+  {
+    "country":"Saudi Arabia, Netherlands, Germany, Jordan, United Arab Emirates, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Saudi Arabia, Syria, Egypt, Lebanon, Kuwait",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Saudi Arabia, United Arab Emirates",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Senegal",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Serbia, South Korea, Slovenia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Serbia, United States",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Singapore",
+    "Movie":6,
+    "TV Show":17
+  },
+  {
+    "country":"Singapore, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Singapore, Japan, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Singapore, Malaysia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Singapore, United States",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"Slovenia, Croatia, Germany, Czech Republic, Qatar",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Somalia, Kenya, Sudan, South Africa, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"South Africa",
+    "Movie":24,
+    "TV Show":6
+  },
+  {
+    "country":"South Africa, Angola",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"South Africa, China, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"South Africa, Germany, Netherlands, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"South Africa, Nigeria",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"South Africa, United States",
+    "Movie":4,
+    "TV Show":0
+  },
+  {
+    "country":"South Africa, United States, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"South Africa, United States, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"South Africa, United States, New Zealand, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"South Korea",
+    "Movie":41,
+    "TV Show":158
+  },
+  {
+    "country":"South Korea, Canada, United States, China",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"South Korea, China",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"South Korea, China, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"South Korea, Czech Republic",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"South Korea, France",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"South Korea, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"South Korea, United States",
+    "Movie":3,
+    "TV Show":3
+  },
+  {
+    "country":"Soviet Union, India",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain",
+    "Movie":97,
+    "TV Show":48
+  },
+  {
+    "country":"Spain, Argentina",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, Belgium, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, Canada, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, Colombia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, Cuba",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Spain, France",
+    "Movie":5,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, France, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, France, Canada, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, France, Italy",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, France, United Kingdom, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, France, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, France, Uruguay",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, Germany",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, Germany, Denmark, United States",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Spain, Italy",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"Spain, Italy, Argentina",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, Mexico",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, Mexico, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, Portugal",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, Switzerland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, Thailand, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, United Kingdom",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"Spain, United Kingdom, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Spain, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Sweden",
+    "Movie":5,
+    "TV Show":8
+  },
+  {
+    "country":"Sweden, Czech Republic, United Kingdom, Denmark, Netherlands",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Sweden, Netherlands",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Sweden, United Kingdom, Finland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Sweden, United States",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"Switzerland",
+    "Movie":1,
+    "TV Show":1
+  },
+  {
+    "country":"Switzerland, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Switzerland, France, Belgium, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Switzerland, United Kingdom, Australia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Switzerland, United Kingdom, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Switzerland, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Switzerland, Vatican City, Italy, Germany, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Syria, France, Lebanon, Qatar",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Taiwan",
+    "Movie":13,
+    "TV Show":68
+  },
+  {
+    "country":"Taiwan, China",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Taiwan, China, France, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Taiwan, Hong Kong, United States, China",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Taiwan, Malaysia",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Thailand",
+    "Movie":37,
+    "TV Show":24
+  },
+  {
+    "country":"Thailand, Canada, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Thailand, China, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Thailand, United States",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Turkey",
+    "Movie":76,
+    "TV Show":29
+  },
+  {
+    "country":"Turkey, Azerbaijan",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Turkey, France, Germany, Poland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Turkey, India",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Turkey, South Korea",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Turkey, United States",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"Ukraine",
+    "Movie":0,
+    "TV Show":2
+  },
+  {
+    "country":"United Arab Emirates",
+    "Movie":13,
+    "TV Show":1
+  },
+  {
+    "country":"United Arab Emirates, Jordan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Arab Emirates, Jordan, Lebanon, Saudi Arabia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Arab Emirates, Romania",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Arab Emirates, United Kingdom, India",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Arab Emirates, United States",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United Arab Emirates, United States, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom",
+    "Movie":206,
+    "TV Show":213
+  },
+  {
+    "country":"United Kingdom,",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Australia",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, Australia, Canada, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Australia, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Australia, France, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Australia, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Belgium",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Belgium, Sweden",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Brazil, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Canada",
+    "Movie":2,
+    "TV Show":2
+  },
+  {
+    "country":"United Kingdom, Canada, France, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Canada, Italy",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Canada, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Canada, United States",
+    "Movie":6,
+    "TV Show":2
+  },
+  {
+    "country":"United Kingdom, Canada, United States, Cayman Islands",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Canada, United States, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, China",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, China, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, China, United States, India",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Czech Republic, Germany, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Czech Republic, United States, Germany, Bahamas",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Denmark, Canada, Croatia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Egypt, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Finland, Germany, United States, Australia, Japan, France, Ireland",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, France",
+    "Movie":5,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, France, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, France, Belgium, Canada, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, France, Belgium, Ireland, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, France, Belgium, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, France, Canada, Belgium, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, France, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, France, Germany, Spain",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, France, Germany, United States",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, France, Poland, Germany, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, France, Spain, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, France, United States",
+    "Movie":4,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, France, United States, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, France, United States, Belgium, Luxembourg, China, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Germany",
+    "Movie":3,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, Germany, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Germany, Canada, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Germany, France, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Germany, Spain, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Germany, United Arab Emirates, New Zealand",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Germany, United States",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Germany, United States, France",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, Hong Kong",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Hungary, Australia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, India",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, India, Sweden",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, India, United States",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Ireland",
+    "Movie":2,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, Ireland, United States",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, Israel, Russia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Italy",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Italy, Israel, Peru, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Japan, United States",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Jordan, Qatar, Iran",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Kenya",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Lithuania",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Malawi",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Namibia, South Africa, Zimbabwe, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, New Zealand",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Nigeria",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Norway, Denmark, Germany, Sweden",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Pakistan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Poland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Poland, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Russia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Russia, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Singapore",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, South Africa",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, South Africa, Australia, United States",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, South Africa, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, South Korea",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Spain",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, Spain, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Spain, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Spain, United States, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Thailand",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, Ukraine, United States",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, United States",
+    "Movie":63,
+    "TV Show":12
+  },
+  {
+    "country":"United Kingdom, United States, Australia",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, United States, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, United States, Czech Republic",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, United States, Dominican Republic",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, United States, France",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, United States, France, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, United States, France, Italy",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, United States, Germany, Denmark, Belgium, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, United States, Ireland",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United Kingdom, United States, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, United States, Morocco",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United Kingdom, United States, Spain, Germany, Greece, Canada",
+    "Movie":2,
+    "TV Show":2
+  },
+  {
+    "country":"United Kingdom, West Germany",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States",
+    "Movie":2058,
+    "TV Show":760
+  },
+  {
+    "country":"United States,",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Argentina",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Australia",
+    "Movie":10,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Australia, China",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Australia, Mexico",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Australia, Samoa, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Australia, South Africa, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Belgium, Canada, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Bermuda, Ecuador",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Botswana",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Brazil",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Brazil, India, Uganda, China",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Brazil, Japan, Spain, India",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Brazil, South Korea, Mexico, Japan, Germany",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Bulgaria",
+    "Movie":4,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Cambodia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Cambodia, Romania",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Canada",
+    "Movie":51,
+    "TV Show":22
+  },
+  {
+    "country":"United States, Canada, Belgium, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Canada, China",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Canada, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Canada, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Canada, Indonesia, United Kingdom, China, Singapore",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Canada, Ireland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Canada, Japan, Panama",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Canada, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Chile",
+    "Movie":2,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Chile, Israel",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, China",
+    "Movie":8,
+    "TV Show":0
+  },
+  {
+    "country":"United States, China, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, China, Colombia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, China, Hong Kong",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United States, China, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Colombia",
+    "Movie":0,
+    "TV Show":3
+  },
+  {
+    "country":"United States, Colombia, Mexico",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Czech Republic",
+    "Movie":2,
+    "TV Show":3
+  },
+  {
+    "country":"United States, Czech Republic, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Denmark",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, East Germany, West Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, France",
+    "Movie":14,
+    "TV Show":2
+  },
+  {
+    "country":"United States, France, Canada",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, France, Canada, Belgium",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, France, Canada, Lebanon, Qatar",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, France, Canada, Spain",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, France, Denmark",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, France, Italy, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, France, Japan",
+    "Movie":2,
+    "TV Show":5
+  },
+  {
+    "country":"United States, France, Mexico",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, France, Serbia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, France, South Korea, Indonesia",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, France, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, France, United Kingdom, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Germany",
+    "Movie":17,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Germany, Australia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Germany, Canada",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Germany, Mexico",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Germany, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Germany, United Kingdom, Australia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Germany, United Kingdom, Italy",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Ghana, Burkina Faso, United Kingdom, Germany, Ethiopia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Greece",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Greece, Brazil",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Greece, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Hong Kong",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Hungary",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Hungary, Ireland, Canada",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Iceland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, India",
+    "Movie":8,
+    "TV Show":1
+  },
+  {
+    "country":"United States, India, Bangladesh",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, India, France",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, India, South Korea, China",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, India, United Arab Emirates",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, India, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Indonesia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Ireland",
+    "Movie":2,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Ireland, United Kingdom, India",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Israel, Italy, South Africa",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Israel, United Kingdom, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Italy",
+    "Movie":4,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Italy, France, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Italy, Romania, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Italy, United Kingdom, Liechtenstein",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Japan",
+    "Movie":6,
+    "TV Show":10
+  },
+  {
+    "country":"United States, Japan, Canada",
+    "Movie":0,
+    "TV Show":2
+  },
+  {
+    "country":"United States, Kazakhstan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Malta, France, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Mexico",
+    "Movie":11,
+    "TV Show":3
+  },
+  {
+    "country":"United States, Mexico, Colombia",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Mexico, Spain, Malta",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Morocco",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Netherlands, Japan, France",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, New Zealand",
+    "Movie":2,
+    "TV Show":3
+  },
+  {
+    "country":"United States, New Zealand, Japan",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, New Zealand, United Kingdom",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Nicaragua",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Nigeria",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Norway, Canada",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Philippines",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Poland",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Russia",
+    "Movie":3,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Senegal",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Singapore",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"United States, South Africa",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"United States, South Korea",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United States, South Korea, China",
+    "Movie":0,
+    "TV Show":2
+  },
+  {
+    "country":"United States, South Korea, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Spain",
+    "Movie":4,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Spain, Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Sweden",
+    "Movie":2,
+    "TV Show":1
+  },
+  {
+    "country":"United States, Sweden, Norway",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Switzerland",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Taiwan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Thailand",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Arab Emirates",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom",
+    "Movie":38,
+    "TV Show":9
+  },
+  {
+    "country":"United States, United Kingdom, Australia",
+    "Movie":3,
+    "TV Show":1
+  },
+  {
+    "country":"United States, United Kingdom, Canada",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom, Canada, China",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom, Canada, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom, Denmark, Sweden",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom, France",
+    "Movie":4,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom, France, Germany, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom, Germany",
+    "Movie":2,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom, Germany, Hungary",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom, India",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom, Italy",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom, Japan",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom, Morocco",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom, New Zealand",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, United Kingdom, Spain, South Korea",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Uruguay",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"United States, Venezuela",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Uruguay",
+    "Movie":3,
+    "TV Show":0
+  },
+  {
+    "country":"Uruguay, Argentina",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Uruguay, Argentina, Germany, Spain",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Uruguay, Argentina, Spain",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Uruguay, Germany",
+    "Movie":0,
+    "TV Show":1
+  },
+  {
+    "country":"Uruguay, Guatemala",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Uruguay, Spain, Mexico",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Venezuela",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Venezuela, Colombia",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Vietnam",
+    "Movie":7,
+    "TV Show":0
+  },
+  {
+    "country":"West Germany",
+    "Movie":1,
+    "TV Show":0
+  },
+  {
+    "country":"Zimbabwe",
+    "Movie":1,
+    "TV Show":0
+  }
+]
